@@ -1,0 +1,14 @@
+# Python virtual environment
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Raw downloaded NCBI GEO archives and intermediate matrices (regenerated via scripts 01-02)
+data/
+
+# macOS and editor clutter
+.DS_Store
+.vscode/
+.idea/
+*.log
